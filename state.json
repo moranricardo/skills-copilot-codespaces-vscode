@@ -1,7 +1,7 @@
 {
   "last_pulse": "2026-07-27T06:20:46.593Z",
   "radio": "unified-ecosystem-auditor",
-  "status": "DEGRADED",
+  "status": "STABLE",
   "telemetry": {
     "github": {
       "pullRequests": 0,
@@ -15,14 +15,14 @@
     "hasAnomalies": false
   },
   "gerrit": {
-    "last_seen_change_id": "I1abc4df7ed26f38ca8b4a17ba2f1c6178457ff8d",
+    "last_seen_change_id": "Iaf69a8c8d03d8a534d724a80b2876a0ef396a099",
     "pending_reviews": 5
   },
   "radios": {
     "didactic-octo-chrome": {
-      "last_sync": "2026-11-28T21:58:00.620Z",
+      "last_sync": "2026-11-29T11:18:15.282Z",
       "status": "ACTIVE"
     }
   },
-  "last_pulsecheck": "2026-11-29T03:20:02.189Z"
+  "last_pulsecheck": "2026-11-29T11:18:15.283Z"
 }
