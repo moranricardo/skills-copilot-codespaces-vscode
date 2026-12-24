@@ -15,14 +15,14 @@
     "hasAnomalies": false
   },
   "gerrit": {
-    "last_seen_change_id": "I0bf2202946e14934442a4743d0e8946b10f30ff6",
+    "last_seen_change_id": "I383eef536b9adb34297966463efd98ce87786646",
     "pending_reviews": 5
   },
   "radios": {
     "didactic-octo-chrome": {
-      "last_sync": "2026-12-24T09:42:12.503Z",
+      "last_sync": "2026-12-24T16:57:21.777Z",
       "status": "ACTIVE"
     }
   },
-  "last_pulsecheck": "2026-12-24T09:42:12.504Z"
+  "last_pulsecheck": "2026-12-24T16:57:21.777Z"
 }
